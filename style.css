@@ -1,0 +1,40 @@
+* {
+  font-family: Helvetica, sans-serif;
+}
+header {
+  background-image: url("./pattern.jpeg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+}
+
+#site-title {
+  font-size: 100px;
+  font-weight: bold;
+  text-align: center;
+  color: khaki;
+  line-height: 300px; /* centers text vertically */
+}
+
+.section {
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
+
+#brushes {
+  background-color: mediumspringgreen;
+}
+
+#frames {
+  background-color: lightcoral;
+}
+
+#paint {
+  background-color: skyblue;
+}
+
+.price-type {
+  font-weight: bold;
+  color: blue;
+}
